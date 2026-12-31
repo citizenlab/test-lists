@@ -664,3 +664,4 @@ https://www.amenbank.com.tn/ebanking-restV2/comptes/cpts,ECON,Economics,2026-12-
 https://www.amenbank.com.tn/,ECON,Economics,2026-12-30,test-lists.ooni.org contribution,Amen Bank Tunisia - main website
 https://www.amenbank.com.tn/ebanking-restV2/communs/pays,ECON,Economics,2026-12-30,test-lists.ooni.org contribution,Amen Bank Tunisia - e-banking countries REST endpoint
 https://www.amenbank.com.tn/agence/gouvernorats/1/,ECON,Economics,2026-12-30,test-lists.ooni.org contribution,Amen Bank Tunisia - agency governorate listing
+https://www.amenbank.com.tn/transferts/getAllBEN,ECON,Economics,2026-12-30,test-lists.ooni.org contribution,Amen Bank Tunisia - transfer beneficiaries endpoint
