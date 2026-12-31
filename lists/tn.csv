@@ -669,3 +669,4 @@ https://www.amenbank.com.tn/user/login,ECON,Economics,2026-12-30,test-lists.ooni
 https://www.amenbank.com.tn/interface/,ECON,Economics,2026-12-30,test-lists.ooni.org contribution,Amen Bank Tunisia - web interface path
 https://www.amenbank.com.tn/ebanking-restV2/interface/,ECON,Economics,2026-12-30,test-lists.ooni.org contribution,Amen Bank Tunisia - e-banking web interface path
 https://www.amenbank.com.tn/ebanking-restV2/agence/gouvernorats/1/,ECON,Economics,2026-12-30,test-lists.ooni.org contribution,Amen Bank Tunisia - e-banking agency governorate listing
+https://www.amenbank.com.tn/ebanking-restV2/transferts/getAllBEN,ECON,Economics,2026-12-30,test-lists.ooni.org contribution,Amen Bank Tunisia - e-banking transfer beneficiaries endpoint
